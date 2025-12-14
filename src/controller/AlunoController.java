@@ -21,11 +21,15 @@ public class AlunoController {
 
     // CREATE
     public Boolean criarAluno(Map<String, String> dados) {
-        try {
-        	if(validarDados(dados)) {return false;}
-            
+        try {        	
+        	if(!validarDados(dados)) {
+        		return false;
+        		
+        	}            
             Aluno aluno = buildAluno(dados);
             return daoAluno.save(aluno);
+            
+         
         } catch (Exception e) {
         	//inserir logica de log
             System.err.println("Erro ao criar aluno: " + e.getMessage());
@@ -80,7 +84,9 @@ public class AlunoController {
     // UPDATE
     public Boolean atualizarAluno(Map<String, String> dados) {
         try {
-        	if(validarDados(dados)) {return false;}
+        	if(!validarDados(dados)) {
+        		return false;
+        	}
             Aluno aluno = buildAluno(dados);
             return daoAluno.update(aluno);
         } catch (Exception e) {
@@ -94,15 +100,11 @@ public class AlunoController {
     }
 
     // DELETE
-    public Boolean deletarAluno(Integer id, String matricula) {
+    public Boolean deletarAluno(String matricula) {
         try {
-            Optional<Aluno> alunoOpt = daoAluno.findById(id);
+            Optional<Aluno> alunoOpt = daoAluno.findById(Integer.parseInt(matricula));
             if (alunoOpt.isPresent()) {
-                Aluno aluno = alunoOpt.get();
-                if (!aluno.getMatricula().equals(matricula)) {
-                    System.err.println("Matrícula não corresponde ao ID");
-                    return false;
-                }
+                Aluno aluno = alunoOpt.get();                
                 return daoAluno.delete(aluno);
             } else {
                 System.err.println("Aluno não encontrado");
@@ -120,18 +122,46 @@ public class AlunoController {
     // =========================
     // HELPERS
     // =========================
-    private Boolean validarDados(Map<String, String> dados) {
-    	if(!Validator.validarNome(dados.get("nome"))){return false;};
-    	if(!Validator.validarEndereco(dados.get("endereco"))){return false;};
-    	if(!Validator.validarTelefone(dados.get("telefone"))){return false;};
-    	if(!Validator.validarEmail(dados.get("email"))){return false;};
-    	if(!Validator.validarMatricula(dados.get("matricula"))){return false;};
-    	if(!Validator.validarNome(dados.get("nomePai"))){return false;};
-    	if(!Validator.validarNome(dados.get("nomeMae"))){return false;};
-    	return true;
-    	
-    	
+    private boolean validarDados(Map<String, String> dados) {
+
+        if (!Validator.validarNome(dados.get("nome"))) {
+        	System.out.println("validarNome falhou");
+            return false;
+        }
+
+        if (!Validator.validarEndereco(dados.get("endereco"))) {
+        	System.out.println("validarEndereco falhou");
+            return false;
+        }
+
+        if (!Validator.validarTelefone(dados.get("telefone"))) {
+        	System.out.println("validarTelefone falhou");
+            return false;
+        }
+
+        if (!Validator.validarEmail(dados.get("email"))) {
+        	System.out.println("validarEmail falhou");
+            return false;
+        }
+
+        if (!Validator.validarMatricula(dados.get("matricula"))) {
+        	System.out.println("validarMatricula falhou");
+            return false;
+        }
+
+        if (!Validator.validarNome(dados.get("nomePai"))) {
+        	System.out.println("validarNome falhou");
+            return false;
+        }
+
+        if (!Validator.validarNome(dados.get("nomeMae"))) {
+        	System.out.println("validarNome falhou");
+            return false;
+        }
+
+        return true;
     }
+
     
     private Map<String, String> buildMap(Aluno aluno) {
     	Map<String, String> mapAluno =new HashMap<>();

@@ -118,12 +118,35 @@ public class MainView {
 		          
 		            }
 		        });
+		        
+		        
+		        JButton deletarCadastro = new JButton("Deletar cadastro");
+		        
+		        deletarCadastro.addActionListener(new ActionListener() {
+		            @Override
+		            public void actionPerformed(ActionEvent e) {            	
+		            	AlunoController controller = new AlunoController();
+		            	BuscarAluno busca = new BuscarAluno();		            		            		
+		            	String matriculaBuscada = busca.MostrarBuscador();
+		            	Boolean response = controller.deletarAluno(matriculaBuscada);
+		            	
+		            	if(response) {
+	                    	JOptionPane.showMessageDialog(null, "Operação realizada com sucesso!");
+	                    	
+	                    }else {
+	                    	JOptionPane.showMessageDialog(null, "Operação falhou verifique");
+	                    }
+		            }
+		        });
+		        
+		        
         
 
         // Adicionar botão ao painel
         JPanel panel = new JPanel();
         panel.add(botaoAbrirFormulario);
         panel.add(botaoLerFormulario);
+        panel.add(deletarCadastro);
         panel.add(botaoLerTudo);
         panel.add(atualizar);
         frame.add(panel);

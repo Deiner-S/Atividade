@@ -37,3 +37,13 @@
   Dica: Nenhum operador corresponde ao nome e tipo de dados dos argumentos fornecidos. Talvez seja necessário adicionar uma conversão de tipo de dados explícita.
   Posição: 145
 [2025-12-14 18:33:57] Erro ao atualizar aluno: Cannot invoke "java.util.Map.get(Object)" because "dados" is null
+[2025-12-14 18:55:18] Erro ao deletar aluno: For input string: "teste3"
+[2025-12-14 18:55:26] Erro ao deletar aluno: Cannot parse null string
+[2025-12-14 18:55:33] Erro ao deletar aluno: Cannot parse null string
+[2025-12-14 18:56:00] Erro ao deletar aluno: For input string: "teste"
+[2025-12-14 18:56:20] Erro ao deletar aluno: For input string: "teste"
+[2025-12-14 19:04:17] Erro ao criar aluno: Cannot invoke "java.util.Map.get(Object)" because "dados" is null
+[2025-12-14 19:08:55] Erro ao criar aluno: Cannot invoke "java.util.Map.get(Object)" because "dados" is null
+[2025-12-14 19:09:02] Erro ao criar aluno: Cannot invoke "java.util.Map.get(Object)" because "dados" is null
+[2025-12-14 19:11:48] Erro ao criar aluno: Cannot invoke "java.util.Map.get(Object)" because "dados" is null
+[2025-12-14 19:11:58] Erro ao criar aluno: Cannot invoke "java.util.Map.get(Object)" because "dados" is null
