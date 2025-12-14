@@ -1,0 +1,39 @@
+[2025-12-14 13:33:12] Teste de log funcionando!
+[2025-12-14 13:34:52] Teste de log funcionando!
+[2025-12-14 13:36:57] Teste de log funcionando!
+[2025-12-14 13:37:15] Teste de log funcionando!
+[2025-12-14 14:36:29] Erro ao criar aluno: ERRO: duplicar valor da chave viola a restrição de unicidade "aluno_pkey"
+  Detalhe: Chave (matricula)=(teste) já existe.
+[2025-12-14 14:37:00] Erro ao criar aluno: Cannot invoke "java.util.Map.get(Object)" because "dados" is null
+[2025-12-14 14:38:12] Erro ao criar aluno: ERRO: duplicar valor da chave viola a restrição de unicidade "aluno_pkey"
+  Detalhe: Chave (matricula)=(teste) já existe.
+[2025-12-14 15:04:11] Erro ao criar aluno: Cannot invoke "java.util.Map.get(Object)" because "dados" is null
+[2025-12-14 15:04:15] Erro ao criar aluno: Cannot invoke "java.util.Map.get(Object)" because "dados" is null
+[2025-12-14 15:50:44] Erro ao buscar aluno: ERRO: operador não existe: text = integer
+  Dica: Nenhum operador corresponde ao nome e tipo de dados dos argumentos fornecidos. Talvez seja necessário adicionar uma conversão de tipo de dados explícita.
+  Posição: 116
+[2025-12-14 16:04:22] Erro ao buscar aluno: ERRO: erro de sintaxe em ou próximo a "SELECTa"
+  Posição: 1
+[2025-12-14 16:05:18] Erro ao buscar aluno: ERRO: erro de sintaxe em ou próximo a "."
+  Posição: 59
+[2025-12-14 16:06:12] Erro ao buscar aluno: ERRO: operador não existe: text = integer
+  Dica: Nenhum operador corresponde ao nome e tipo de dados dos argumentos fornecidos. Talvez seja necessário adicionar uma conversão de tipo de dados explícita.
+  Posição: 158
+[2025-12-14 16:07:10] Erro ao buscar aluno: ERRO: operador não existe: text = integer
+  Dica: Nenhum operador corresponde ao nome e tipo de dados dos argumentos fornecidos. Talvez seja necessário adicionar uma conversão de tipo de dados explícita.
+  Posição: 158
+[2025-12-14 16:08:17] Erro ao buscar aluno: [Ljava.lang.StackTraceElement;@7396b04
+[2025-12-14 18:11:42] Erro ao atualizar aluno: This connection has been closed.
+[2025-12-14 18:13:07] Erro ao atualizar aluno: ERRO: operador não existe: text = integer
+  Dica: Nenhum operador corresponde ao nome e tipo de dados dos argumentos fornecidos. Talvez seja necessário adicionar uma conversão de tipo de dados explícita.
+  Posição: 145
+[2025-12-14 18:16:07] Erro ao atualizar aluno: ERRO: operador não existe: text = integer
+  Dica: Nenhum operador corresponde ao nome e tipo de dados dos argumentos fornecidos. Talvez seja necessário adicionar uma conversão de tipo de dados explícita.
+  Posição: 145
+[2025-12-14 18:24:16] Erro ao atualizar aluno: ERRO: operador não existe: text = integer
+  Dica: Nenhum operador corresponde ao nome e tipo de dados dos argumentos fornecidos. Talvez seja necessário adicionar uma conversão de tipo de dados explícita.
+  Posição: 145
+[2025-12-14 18:28:28] Erro ao atualizar aluno: ERRO: operador não existe: text = integer
+  Dica: Nenhum operador corresponde ao nome e tipo de dados dos argumentos fornecidos. Talvez seja necessário adicionar uma conversão de tipo de dados explícita.
+  Posição: 145
+[2025-12-14 18:33:57] Erro ao atualizar aluno: Cannot invoke "java.util.Map.get(Object)" because "dados" is null
